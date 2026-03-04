@@ -1,0 +1,353 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:05.45,0:00:06.73,Default,,0,0,0,,[gasps]\NHuh?
+Dialogue: 0,0:00:06.93,0:00:09.13,Default,,0,0,0,,Uhh! Aargh! Uhh!
+Dialogue: 0,0:00:09.33,0:00:11.85,Default,,0,0,0,,[groaning]
+Dialogue: 0,0:00:12.57,0:00:14.29,Default,,0,0,0,,What?
+Dialogue: 0,0:00:14.49,0:00:16.65,Default,,0,0,0,,Uhh!
+Dialogue: 0,0:00:16.89,0:00:18.09,Default,,0,0,0,,Huh?
+Dialogue: 0,0:00:18.29,0:00:19.25,Default,,0,0,0,,Am I the only one
+Dialogue: 0,0:00:19.45,0:00:21.25,Default,,0,0,0,,who has no idea\Nwhere we are?
+Dialogue: 0,0:00:21.45,0:00:22.97,Default,,0,0,0,,[English accent] Why, you're\Nright where you belong,
+Dialogue: 0,0:00:23.17,0:00:24.37,Default,,0,0,0,,my duckies.
+Dialogue: 0,0:00:24.57,0:00:26.29,Default,,0,0,0,,You're in school.
+Dialogue: 0,0:00:30.57,0:00:32.21,Default,,0,0,0,,That's right,\Nlads and lovies.
+Dialogue: 0,0:00:32.41,0:00:34.85,Default,,0,0,0,,You're the only students\Nat Mad Mod's institute
+Dialogue: 0,0:00:35.05,0:00:37.89,Default,,0,0,0,,for bratty teenage do-gooders.
+Dialogue: 0,0:00:39.01,0:00:43.21,Default,,0,0,0,,And it's high time someone\Ntaught you sprogs a lesson.
+Dialogue: 0,0:00:43.41,0:00:45.65,Default,,0,0,0,,[all groaning]
+Dialogue: 0,0:00:46.37,0:00:47.57,Default,,0,0,0,,Uh-oh.
+Dialogue: 0,0:00:50.33,0:00:52.93,Default,,0,0,0,,[theme music]
+Dialogue: 0,0:00:53.13,0:00:54.77,Default,,0,0,0,,[singing in foreign language]
+Dialogue: 0,0:00:57.81,0:00:58.85,Default,,0,0,0,,{\i1}H'{\i0} Teen Titans {\i1}N'{\i0}
+Dialogue: 0,0:01:03.29,0:01:04.81,Default,,0,0,0,,{\i1}H'{\i0} Teen Titans {\i1}N'{\i0}
+Dialogue: 0,0:01:14.49,0:01:16.93,Default,,0,0,0,,{\i1}H'{\i0} Teen Titans go H'
+Dialogue: 0,0:01:22.73,0:01:24.13,Default,,0,0,0,,{\i1}H'{\i0} Teen Titans {\i1}N'{\i0}
+Dialogue: 0,0:01:28.41,0:01:29.49,Default,,0,0,0,,{\i1}H'{\i0} Teen Titans {\i1}N'{\i0}
+Dialogue: 0,0:01:39.49,0:01:41.41,Default,,0,0,0,,{\i1}H'{\i0} Teen Titans go H'
+Dialogue: 0,0:01:43.37,0:01:44.97,Default,,0,0,0,,{\i1}H'{\i0} One two three four go MN'
+Dialogue: 0,0:01:45.17,0:01:46.37,Default,,0,0,0,,Teen Titans!
+Dialogue: 0,0:01:50.57,0:01:52.81,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:01:53.01,0:01:54.09,Default,,0,0,0,,Uhh!
+Dialogue: 0,0:01:54.29,0:01:55.73,Default,,0,0,0,,Titans, move!
+Dialogue: 0,0:01:55.93,0:01:57.05,Default,,0,0,0,,Uhh!
+Dialogue: 0,0:02:01.37,0:02:02.97,Default,,0,0,0,,[groaning]
+Dialogue: 0,0:02:03.17,0:02:05.81,Default,,0,0,0,,My star boots\Nare useless.
+Dialogue: 0,0:02:06.01,0:02:08.57,Default,,0,0,0,,Specially designed\Nchairs, love.
+Dialogue: 0,0:02:08.77,0:02:10.45,Default,,0,0,0,,Can't have those\Nnasty super powers
+Dialogue: 0,0:02:10.65,0:02:12.45,Default,,0,0,0,,disrupting my lecture,\Nnow, can I?
+Dialogue: 0,0:02:12.65,0:02:13.97,Default,,0,0,0,,(Robin)\N'Get away from her!'
+Dialogue: 0,0:02:16.97,0:02:18.33,Default,,0,0,0,,Uhh!
+Dialogue: 0,0:02:18.53,0:02:19.89,Default,,0,0,0,,Now don't get\Nyour knickers in a twist
+Dialogue: 0,0:02:20.09,0:02:21.37,Default,,0,0,0,,my little snot.
+Dialogue: 0,0:02:22.77,0:02:24.41,Default,,0,0,0,,I didn't go to all the trouble\Nof building this school
+Dialogue: 0,0:02:24.61,0:02:27.17,Default,,0,0,0,,and filling your tower\Nwith knockout gas
+Dialogue: 0,0:02:27.37,0:02:29.01,Default,,0,0,0,,just to finish you off\Nlickety-split.
+Dialogue: 0,0:02:29.21,0:02:30.49,Default,,0,0,0,,Then what do you want?
+Dialogue: 0,0:02:30.73,0:02:32.69,Default,,0,0,0,,Just what I said, dearie
+Dialogue: 0,0:02:32.89,0:02:34.65,Default,,0,0,0,,to teach you lot a lesson.
+Dialogue: 0,0:02:35.05,0:02:37.89,Default,,0,0,0,,Yes, I've been watching\Nyou children misbehave
+Dialogue: 0,0:02:38.09,0:02:41.33,Default,,0,0,0,,and I hate misbehaving children.
+Dialogue: 0,0:02:43.21,0:02:44.69,Default,,0,0,0,,'Fighting crime'
+Dialogue: 0,0:02:44.89,0:02:46.73,Default,,0,0,0,,'saving lives'
+Dialogue: 0,0:02:46.93,0:02:49.37,Default,,0,0,0,,interfering with the plans\Nof hard-working villains.
+Dialogue: 0,0:02:50.01,0:02:53.01,Default,,0,0,0,,Why, you lot are nothing but\Na bunch of troublemakers
+Dialogue: 0,0:02:53.21,0:02:55.45,Default,,0,0,0,,but you'll learn\Nyour place soon enough.
+Dialogue: 0,0:02:55.65,0:02:57.81,Default,,0,0,0,,You see, I'm older than you,\Nso I'm bigger
+Dialogue: 0,0:02:58.01,0:03:00.25,Default,,0,0,0,,badder and better.
+Dialogue: 0,0:03:00.45,0:03:02.57,Default,,0,0,0,,Say what--\NOw!
+Dialogue: 0,0:03:02.77,0:03:05.01,Default,,0,0,0,,You're in my world now
+Dialogue: 0,0:03:05.21,0:03:06.37,Default,,0,0,0,,and you won't be getting out
+Dialogue: 0,0:03:06.57,0:03:08.45,Default,,0,0,0,,till you've learned\Nsome proper respect.
+Dialogue: 0,0:03:08.65,0:03:10.41,Default,,0,0,0,,We will get out,\Nand when we do--
+Dialogue: 0,0:03:10.61,0:03:11.77,Default,,0,0,0,,[bell ringing]
+Dialogue: 0,0:03:11.97,0:03:14.97,Default,,0,0,0,,Oh, dear.\NThere's the bell, my duckies.
+Dialogue: 0,0:03:15.17,0:03:16.61,Default,,0,0,0,,Off to class.
+Dialogue: 0,0:03:16.81,0:03:19.29,Default,,0,0,0,,[all shouting]
+Dialogue: 0,0:03:19.49,0:03:21.73,Default,,0,0,0,,Aah!
+Dialogue: 0,0:03:22.33,0:03:23.01,Default,,0,0,0,,Aah!
+Dialogue: 0,0:03:29.73,0:03:31.57,Default,,0,0,0,,Now how can I\Nteach you anything
+Dialogue: 0,0:03:31.77,0:03:34.09,Default,,0,0,0,,if you won't\Nsit still and listen?
+Dialogue: 0,0:03:34.29,0:03:35.61,Default,,0,0,0,,Huh?
+Dialogue: 0,0:03:37.89,0:03:40.65,Default,,0,0,0,,One of my hypno-screens\Nought to get your attention
+Dialogue: 0,0:03:40.85,0:03:43.89,Default,,0,0,0,,and it'll erase everything\Nin your brain as well.
+Dialogue: 0,0:03:44.09,0:03:46.65,Default,,0,0,0,,[evil laughter]
+Dialogue: 0,0:03:46.85,0:03:48.89,Default,,0,0,0,,Can't let him hypnotize me.
+Dialogue: 0,0:03:49.09,0:03:52.01,Default,,0,0,0,,Got to stay focused.
+Dialogue: 0,0:03:52.21,0:03:54.09,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:04:04.65,0:04:05.69,Default,,0,0,0,,Uhh, aargh!
+Dialogue: 0,0:04:09.61,0:04:11.37,Default,,0,0,0,,{\i1}(Mad Mod)\NNaughty swotty.{\i0}
+Dialogue: 0,0:04:11.57,0:04:13.85,Default,,0,0,0,,{\i1}If you're gonna\Ndestroy school property{\i0}
+Dialogue: 0,0:04:14.05,0:04:16.33,Default,,0,0,0,,{\i1}school property's\Ngonna destroy you.{\i0}
+Dialogue: 0,0:04:16.53,0:04:17.49,Default,,0,0,0,,Whoa.
+Dialogue: 0,0:04:19.89,0:04:23.17,Default,,0,0,0,,{\i1}Right, then.\NCount along with Moddy.{\i0}
+Dialogue: 0,0:04:23.37,0:04:25.33,Default,,0,0,0,,{\i1}Ten, nine, eight{\i0}
+Dialogue: 0,0:04:25.53,0:04:26.61,Default,,0,0,0,,{\i1}SEVEN{\i0}
+Dialogue: 0,0:04:26.81,0:04:27.69,Default,,0,0,0,,{\i1}SIX{\i0}
+Dialogue: 0,0:04:27.89,0:04:28.73,Default,,0,0,0,,{\i1}five{\i0}
+Dialogue: 0,0:04:28.93,0:04:29.73,Default,,0,0,0,,{\i1}four{\i0}
+Dialogue: 0,0:04:29.93,0:04:30.77,Default,,0,0,0,,three
+Dialogue: 0,0:04:30.97,0:04:31.77,Default,,0,0,0,,{\i1}two{\i0}
+Dialogue: 0,0:04:31.97,0:04:32.85,Default,,0,0,0,,0H9.
+Dialogue: 0,0:04:33.05,0:04:34.01,Default,,0,0,0,,Swoosh
+Dialogue: 0,0:04:36.37,0:04:38.01,Default,,0,0,0,,Aah! Uhh!
+Dialogue: 0,0:04:39.33,0:04:40.53,Default,,0,0,0,,[Sighs]
+Dialogue: 0,0:04:40.73,0:04:42.69,Default,,0,0,0,,There goes my shot\Nat perfect attendance.
+Dialogue: 0,0:04:42.89,0:04:46.09,Default,,0,0,0,,Don't be so sure,\Nmy little duckie.
+Dialogue: 0,0:04:46.29,0:04:47.89,Default,,0,0,0,,You may be out\Nof the classroom
+Dialogue: 0,0:04:48.09,0:04:50.81,Default,,0,0,0,,but class is never dismissed.
+Dialogue: 0,0:04:54.65,0:04:55.89,Default,,0,0,0,,- Next |esson..\N- Huh!
+Dialogue: 0,0:04:56.09,0:04:58.53,Default,,0,0,0,,{\i1}'{\i0} PhYSics!\N- Huh?
+Dialogue: 0,0:04:58.93,0:05:00.37,Default,,0,0,0,,What goes up, stays up.
+Dialogue: 0,0:05:00.57,0:05:02.37,Default,,0,0,0,,[evil laughter]
+Dialogue: 0,0:05:04.25,0:05:05.69,Default,,0,0,0,,Until I take it down.
+Dialogue: 0,0:05:07.65,0:05:09.89,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:05:19.09,0:05:20.85,Default,,0,0,0,,Aah! Uhh!
+Dialogue: 0,0:05:31.65,0:05:32.53,Default,,0,0,0,,Uhh!
+Dialogue: 0,0:05:34.01,0:05:34.97,Default,,0,0,0,,How did he..
+Dialogue: 0,0:05:35.17,0:05:36.05,Default,,0,0,0,,[blowing a raspberry]
+Dialogue: 0,0:05:39.73,0:05:40.85,Default,,0,0,0,,[whistles]
+Dialogue: 0,0:05:42.85,0:05:45.01,Default,,0,0,0,,You may as well chuck in\Nthe sponge, laddie.
+Dialogue: 0,0:05:45.21,0:05:46.93,Default,,0,0,0,,You can't catch\Nthe likes of me.
+Dialogue: 0,0:05:48.81,0:05:50.81,Default,,0,0,0,,[music continues]
+Dialogue: 0,0:05:54.77,0:05:58.01,Default,,0,0,0,,[panting]
+Dialogue: 0,0:06:03.69,0:06:05.33,Default,,0,0,0,,Now, what did I tell you?
+Dialogue: 0,0:06:05.53,0:06:07.77,Default,,0,0,0,,Children today won't listen\Nto their betters.
+Dialogue: 0,0:06:07.97,0:06:09.77,Default,,0,0,0,,They have to learn\Neverything the hard--
+Dialogue: 0,0:06:09.97,0:06:11.05,Default,,0,0,0,,Hey! Oi!
+Dialogue: 0,0:06:11.25,0:06:13.65,Default,,0,0,0,,No throwing things while\Nteacher is talking.
+Dialogue: 0,0:06:21.17,0:06:23.09,Default,,0,0,0,,What?
+Dialogue: 0,0:06:24.49,0:06:25.81,Default,,0,0,0,,You've got to be\Nkidding me.
+Dialogue: 0,0:06:26.01,0:06:28.13,Default,,0,0,0,,- 'No!'\N- Starfire!
+Dialogue: 0,0:06:29.89,0:06:31.85,Default,,0,0,0,,[music continues]
+Dialogue: 0,0:06:32.05,0:06:33.65,Default,,0,0,0,,(Starfire)\N'No!'
+Dialogue: 0,0:06:37.49,0:06:41.21,Default,,0,0,0,,I will not read your book of\Nmeanness and swirls.
+Dialogue: 0,0:06:41.41,0:06:43.41,Default,,0,0,0,,{\i1}Now, now, love.\NIt's for your own good.{\i0}
+Dialogue: 0,0:06:43.61,0:06:45.25,Default,,0,0,0,,{\i1}Nothing teaches discipline\Nand respect{\i0}
+Dialogue: 0,0:06:45.45,0:06:47.61,Default,,0,0,0,,{\i1}like a brain-erasing trance.{\i0}
+Dialogue: 0,0:06:47.81,0:06:49.57,Default,,0,0,0,,[groaning]
+Dialogue: 0,0:06:49.77,0:06:51.01,Default,,0,0,0,,[gasping]
+Dialogue: 0,0:06:51.21,0:06:53.73,Default,,0,0,0,,{\i1}Besides, if you won't\Nstop squirming{\i0}
+Dialogue: 0,0:06:54.93,0:06:56.93,Default,,0,0,0,,{\i1}I won't stop squashing!{\i0}
+Dialogue: 0,0:06:59.33,0:07:00.09,Default,,0,0,0,,Oh..
+Dialogue: 0,0:07:01.01,0:07:02.01,Default,,0,0,0,,Aah!
+Dialogue: 0,0:07:10.21,0:07:11.41,Default,,0,0,0,,Aah!
+Dialogue: 0,0:07:17.49,0:07:19.25,Default,,0,0,0,,Aah!
+Dialogue: 0,0:07:23.29,0:07:24.77,Default,,0,0,0,,[music continues]
+Dialogue: 0,0:07:24.97,0:07:27.77,Default,,0,0,0,,Are all the schools\Non your planet this horrible?
+Dialogue: 0,0:07:29.65,0:07:30.77,Default,,0,0,0,,- Come on.\N- Oh!
+Dialogue: 0,0:07:36.45,0:07:37.37,Default,,0,0,0,,Aah!
+Dialogue: 0,0:07:52.61,0:07:54.53,Default,,0,0,0,,Robin, I wish to thank you
+Dialogue: 0,0:07:54.73,0:07:55.97,Default,,0,0,0,,for rescuing me from--
+Dialogue: 0,0:07:56.17,0:07:57.25,Default,,0,0,0,,Don't thank me yet.
+Dialogue: 0,0:07:57.45,0:07:59.69,Default,,0,0,0,,Mad Mod still has us\Nright where he wants us.
+Dialogue: 0,0:07:59.89,0:08:00.89,Default,,0,0,0,,I know we could take him
+Dialogue: 0,0:08:01.05,0:08:02.49,Default,,0,0,0,,if we could just get\Nour hands on him
+Dialogue: 0,0:08:02.65,0:08:04.53,Default,,0,0,0,,but every time we get\Nout of one trap..
+Dialogue: 0,0:08:04.73,0:08:05.61,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:08:10.77,0:08:12.53,Default,,0,0,0,,There's another one waiting.
+Dialogue: 0,0:08:12.73,0:08:14.77,Default,,0,0,0,,Hvah!
+Dialogue: 0,0:08:15.33,0:08:16.33,Default,,0,0,0,,{\i1}Run, my duckies.{\i0}
+Dialogue: 0,0:08:16.53,0:08:17.61,Default,,0,0,0,,{\i1}Run all you like{\i0}
+Dialogue: 0,0:08:17.81,0:08:19.81,Default,,0,0,0,,{\i1}but you'll never get out.{\i0}
+Dialogue: 0,0:08:20.01,0:08:23.21,Default,,0,0,0,,'Ahh!\N'Ahh!
+Dialogue: 0,0:08:26.41,0:08:28.33,Default,,0,0,0,,{\i1}It's no good\Nprocrastinating, really{\i0}
+Dialogue: 0,0:08:28.53,0:08:32.77,Default,,0,0,0,,{\i1}because sooner or later,\Nyou'll both end up like him.{\i0}
+Dialogue: 0,0:08:32.97,0:08:34.25,Default,,0,0,0,,(Robin)\N'Beast Boy!'
+Dialogue: 0,0:08:34.45,0:08:35.65,Default,,0,0,0,,{\i1}Oh, yeah.{\i0}
+Dialogue: 0,0:08:35.85,0:08:38.29,Default,,0,0,0,,{\i1}A model student, that one.\NLovely.{\i0}
+Dialogue: 0,0:08:38.49,0:08:40.77,Default,,0,0,0,,{\i1}Sits there quietly.{\i0}
+Dialogue: 0,0:08:40.97,0:08:42.61,Default,,0,0,0,,{\i1}Never thinks about\Nmisbehaving.{\i0}
+Dialogue: 0,0:08:42.81,0:08:45.53,Default,,0,0,0,,{\i1}Matter of fact,\Nhe never thinks at all!{\i0}
+Dialogue: 0,0:08:45.73,0:08:46.61,Default,,0,0,0,,[Mad Mod laughing]
+Dialogue: 0,0:08:46.81,0:08:48.13,Default,,0,0,0,,Beast Boy, awaken.
+Dialogue: 0,0:08:48.33,0:08:49.57,Default,,0,0,0,,Your friends are here.
+Dialogue: 0,0:08:49.77,0:08:50.81,Default,,0,0,0,,Beast Boy?
+Dialogue: 0,0:08:55.13,0:08:56.97,Default,,0,0,0,,Wait.\NTrust me.
+Dialogue: 0,0:08:57.17,0:08:59.89,Default,,0,0,0,,[bubbling]
+Dialogue: 0,0:09:08.17,0:09:09.01,Default,,0,0,0,,Here's your hall pass.
+Dialogue: 0,0:09:09.21,0:09:10.29,Default,,0,0,0,,Meet you outside.
+Dialogue: 0,0:09:22.73,0:09:23.73,Default,,0,0,0,,Beast Boy?
+Dialogue: 0,0:09:23.93,0:09:26.37,Default,,0,0,0,,It is I, Starfire,\Nyourffiend.
+Dialogue: 0,0:09:26.57,0:09:28.49,Default,,0,0,0,,Please...speak to me.
+Dialogue: 0,0:09:28.69,0:09:31.61,Default,,0,0,0,,Beast Boy! Beast Boy!
+Dialogue: 0,0:09:31.81,0:09:32.61,Default,,0,0,0,,[inhales]
+Dialogue: 0,0:09:32.81,0:09:36.33,Default,,0,0,0,,Beast Boy!!
+Dialogue: 0,0:09:37.05,0:09:39.61,Default,,0,0,0,,[mumbles]
+Dialogue: 0,0:09:39.81,0:09:40.85,Default,,0,0,0,,Uh, Star
+Dialogue: 0,0:09:41.05,0:09:42.49,Default,,0,0,0,,I don't think that's working.
+Dialogue: 0,0:09:42.69,0:09:43.89,Default,,0,0,0,,But we must do something
+Dialogue: 0,0:09:44.09,0:09:46.53,Default,,0,0,0,,or he will remain\Nthis way forever.
+Dialogue: 0,0:09:46.73,0:09:48.93,Default,,0,0,0,,[babbling]
+Dialogue: 0,0:09:49.69,0:09:50.65,Default,,0,0,0,,[clattering]
+Dialogue: 0,0:09:50.85,0:09:52.57,Default,,0,0,0,,Mad Mod.\NCome on.
+Dialogue: 0,0:09:55.41,0:09:57.77,Default,,0,0,0,,We'll hide here and then\Ntake him by surprise.
+Dialogue: 0,0:09:59.49,0:10:01.49,Default,,0,0,0,,[Beast Boy mumbling]
+Dialogue: 0,0:10:01.69,0:10:03.29,Default,,0,0,0,,Any way to keep him quiet?
+Dialogue: 0,0:10:06.21,0:10:07.65,Default,,0,0,0,,Eww.
+Dialogue: 0,0:10:11.45,0:10:12.49,Default,,0,0,0,,-Aaahhh!\N-Aaahhh!
+Dialogue: 0,0:10:16.13,0:10:17.85,Default,,0,0,0,,Cyborg, Raven..
+Dialogue: 0,0:10:18.05,0:10:19.49,Default,,0,0,0,,How glad we are\Nto see you.
+Dialogue: 0,0:10:21.93,0:10:23.33,Default,,0,0,0,,This place\Nis making me crazy.
+Dialogue: 0,0:10:23.53,0:10:24.57,Default,,0,0,0,,Tell me about it.
+Dialogue: 0,0:10:24.77,0:10:25.97,Default,,0,0,0,,Mad Mod's whacked-out\Ncomputer lab
+Dialogue: 0,0:10:26.17,0:10:27.89,Default,,0,0,0,,nearly crashed my hard drive.
+Dialogue: 0,0:10:28.09,0:10:30.41,Default,,0,0,0,,Where did our captor\Nsend you?
+Dialogue: 0,0:10:30.61,0:10:31.73,Default,,0,0,0,,Gym.
+Dialogue: 0,0:10:33.85,0:10:34.97,Default,,0,0,0,,Anybody seen B. B.?
+Dialogue: 0,0:10:35.17,0:10:36.45,Default,,0,0,0,,[Beast Boy mumbling]
+Dialogue: 0,0:10:41.33,0:10:42.77,Default,,0,0,0,,Mad Mod's hypno-screens.
+Dialogue: 0,0:10:42.97,0:10:45.17,Default,,0,0,0,,We can't snap him out of it.\NWe've tried everything.
+Dialogue: 0,0:10:45.37,0:10:47.01,Default,,0,0,0,,Did you try this?
+Dialogue: 0,0:10:47.97,0:10:49.65,Default,,0,0,0,,[burping]
+Dialogue: 0,0:10:49.85,0:10:51.73,Default,,0,0,0,,[laughing]
+Dialogue: 0,0:10:52.21,0:10:53.77,Default,,0,0,0,,Nice one! Ha ha!
+Dialogue: 0,0:10:55.33,0:10:57.21,Default,,0,0,0,,Uh...how did I get here
+Dialogue: 0,0:10:57.41,0:10:59.13,Default,,0,0,0,,and why am I covered in drool?
+Dialogue: 0,0:10:59.33,0:11:00.37,Default,,0,0,0,,Wonderful!
+Dialogue: 0,0:11:00.57,0:11:02.85,Default,,0,0,0,,Now we need only\Nto locate an exit!
+Dialogue: 0,0:11:03.05,0:11:05.41,Default,,0,0,0,,Or just keep blastin'\Ntill we make one.
+Dialogue: 0,0:11:05.61,0:11:08.45,Default,,0,0,0,,Easy. Last thing I smashed\Ntried to smash me back.
+Dialogue: 0,0:11:08.65,0:11:10.57,Default,,0,0,0,,I'm sure this whole place\Nis booby-trapped.
+Dialogue: 0,0:11:10.77,0:11:12.13,Default,,0,0,0,,Then how are we\Nsupposed to get out?
+Dialogue: 0,0:11:12.33,0:11:14.81,Default,,0,0,0,,We're not.\NDon't you get it?
+Dialogue: 0,0:11:15.01,0:11:16.69,Default,,0,0,0,,Mad Mod's just gonna keep\Nmessing with us unti|--
+Dialogue: 0,0:11:16.89,0:11:18.29,Default,,0,0,0,,We mess with him!
+Dialogue: 0,0:11:18.49,0:11:20.73,Default,,0,0,0,,That cane of his controls\Neverything in here!
+Dialogue: 0,0:11:20.93,0:11:21.77,Default,,0,0,0,,We take the cane..
+Dialogue: 0,0:11:21.97,0:11:23.09,Default,,0,0,0,,We take contro|..
+Dialogue: 0,0:11:23.29,0:11:26.17,Default,,0,0,0,,And take him down.\NI'll find him!
+Dialogue: 0,0:11:26.37,0:11:29.33,Default,,0,0,0,,That demented doofus\Nis never hypnotizing me again!
+Dialogue: 0,0:11:34.41,0:11:37.13,Default,,0,0,0,,Come on.\NWon't you lot ever learn?
+Dialogue: 0,0:11:37.33,0:11:39.09,Default,,0,0,0,,You're in my world,\Nmy duckies.
+Dialogue: 0,0:11:39.41,0:11:40.93,Default,,0,0,0,,You can't win.
+Dialogue: 0,0:11:41.13,0:11:43.57,Default,,0,0,0,,- Titans, go!\N- But how do I--
+Dialogue: 0,0:11:43.77,0:11:45.17,Default,,0,0,0,,(Cybvrg)\NMake him laugh!
+Dialogue: 0,0:11:47.13,0:11:51.45,Default,,0,0,0,,How many okarins does it take\Nto hogey a morphlark?
+Dialogue: 0,0:11:52.61,0:11:53.57,Default,,0,0,0,,Finbar!
+Dialogue: 0,0:11:53.77,0:11:56.01,Default,,0,0,0,,[babbling]
+Dialogue: 0,0:11:58.33,0:12:01.09,Default,,0,0,0,,Um...boogers?
+Dialogue: 0,0:12:01.29,0:12:02.45,Default,,0,0,0,,[laughing]
+Dialogue: 0,0:12:02.65,0:12:04.33,Default,,0,0,0,,Boogers!\NHa ha ha ha!
+Dialogue: 0,0:12:05.49,0:12:06.73,Default,,0,0,0,,Oh, man!
+Dialogue: 0,0:12:06.93,0:12:07.85,Default,,0,0,0,,Wha..
+Dialogue: 0,0:12:11.09,0:12:13.65,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:12:21.73,0:12:24.37,Default,,0,0,0,,[singing in foreign language]
+Dialogue: 0,0:12:43.73,0:12:46.29,Default,,0,0,0,,[singing continues]
+Dialogue: 0,0:13:02.01,0:13:04.73,Default,,0,0,0,,[singing continues]
+Dialogue: 0,0:13:21.69,0:13:24.41,Default,,0,0,0,,[singing continues]
+Dialogue: 0,0:13:50.93,0:13:53.69,Default,,0,0,0,,[music continues]
+Dialogue: 0,0:14:06.05,0:14:07.61,Default,,0,0,0,,[all screaming]
+Dialogue: 0,0:14:15.65,0:14:18.37,Default,,0,0,0,,- No way!\N- ls that what I think it is?
+Dialogue: 0,0:14:18.57,0:14:19.93,Default,,0,0,0,,One way to find out.
+Dialogue: 0,0:14:20.13,0:14:22.81,Default,,0,0,0,,(Cyborg)\NLooks like the real deal.
+Dialogue: 0,0:14:23.01,0:14:24.33,Default,,0,0,0,,Aah!\NAah!
+Dialogue: 0,0:14:24.89,0:14:25.89,Default,,0,0,0,,[gasping]
+Dialogue: 0,0:14:26.09,0:14:27.37,Default,,0,0,0,,{\i1}'{\i0} No!\N- Uh!
+Dialogue: 0,0:14:31.97,0:14:34.25,Default,,0,0,0,,(Robin)\NRight back where we started.
+Dialogue: 0,0:14:34.45,0:14:37.89,Default,,0,0,0,,Of course you are,\Nmy duckies.
+Dialogue: 0,0:14:38.09,0:14:39.29,Default,,0,0,0,,Class is over.
+Dialogue: 0,0:14:39.45,0:14:41.85,Default,,0,0,0,,And you lot haven't\Nlearned a thing.
+Dialogue: 0,0:14:42.05,0:14:44.77,Default,,0,0,0,,That's a failing grade\Nfor each blooming one of ya.
+Dialogue: 0,0:14:44.97,0:14:47.61,Default,,0,0,0,,There's only\None thing for it
+Dialogue: 0,0:14:47.81,0:14:51.49,Default,,0,0,0,,you'll have to repeat\Nthe entire lesson!
+Dialogue: 0,0:14:51.93,0:14:54.05,Default,,0,0,0,,[evil laughter]
+Dialogue: 0,0:14:56.69,0:14:58.65,Default,,0,0,0,,[laughter continues]
+Dialogue: 0,0:15:02.01,0:15:03.89,Default,,0,0,0,,Time for class,\Nmy duckies.
+Dialogue: 0,0:15:04.09,0:15:05.85,Default,,0,0,0,,Everyone back to your seats!
+Dialogue: 0,0:15:06.05,0:15:07.85,Default,,0,0,0,,Titans, get that cane!
+Dialogue: 0,0:15:08.05,0:15:09.77,Default,,0,0,0,,Yaaaah!
+Dialogue: 0,0:15:09.97,0:15:11.21,Default,,0,0,0,,Yah!
+Dialogue: 0,0:15:11.41,0:15:13.37,Default,,0,0,0,,Raaaah!
+Dialogue: 0,0:15:13.57,0:15:14.49,Default,,0,0,0,,Um..
+Dialogue: 0,0:15:21.89,0:15:24.57,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:15:34.33,0:15:35.57,Default,,0,0,0,,Oi, no roughhousing!
+Dialogue: 0,0:15:35.77,0:15:37.57,Default,,0,0,0,,Do I have to separate\Nyou lot?
+Dialogue: 0,0:15:41.37,0:15:42.01,Default,,0,0,0,,Eee!
+Dialogue: 0,0:15:51.93,0:15:52.33,Default,,0,0,0,,Huh?
+Dialogue: 0,0:15:52.53,0:15:53.49,Default,,0,0,0,,[Cfash]\N' Uh!
+Dialogue: 0,0:15:55.69,0:15:56.25,Default,,0,0,0,,Yo!
+Dialogue: 0,0:16:04.97,0:16:08.21,Default,,0,0,0,,Whoa-oa!
+Dialogue: 0,0:16:18.81,0:16:21.49,Default,,0,0,0,,[music continues]
+Dialogue: 0,0:16:23.97,0:16:26.41,Default,,0,0,0,,Azriot Neptrion Zyntos!
+Dialogue: 0,0:16:32.97,0:16:34.29,Default,,0,0,0,,Whoooooa!
+Dialogue: 0,0:16:36.17,0:16:36.93,Default,,0,0,0,,Little help here?
+Dialogue: 0,0:16:37.13,0:16:39.01,Default,,0,0,0,,I don't do funny.
+Dialogue: 0,0:16:39.21,0:16:41.05,Default,,0,0,0,,You asked for it.
+Dialogue: 0,0:16:44.85,0:16:46.37,Default,,0,0,0,,[laughing]\NAwesome!
+Dialogue: 0,0:16:48.37,0:16:50.37,Default,,0,0,0,,Aw, not again!
+Dialogue: 0,0:16:51.33,0:16:52.57,Default,,0,0,0,,[Clank]
+Dialogue: 0,0:16:52.77,0:16:54.61,Default,,0,0,0,,[Clank]
+Dialogue: 0,0:16:57.81,0:16:59.01,Default,,0,0,0,,[bellowing]
+Dialogue: 0,0:17:06.21,0:17:08.49,Default,,0,0,0,,Huh? Aah!
+Dialogue: 0,0:17:09.41,0:17:11.77,Default,,0,0,0,,[music continues]
+Dialogue: 0,0:17:26.45,0:17:27.65,Default,,0,0,0,,[electricity crackling]
+Dialogue: 0,0:17:34.01,0:17:35.49,Default,,0,0,0,,No!
+Dialogue: 0,0:17:41.81,0:17:43.65,Default,,0,0,0,,Don't look at the screen.\NDon't look at the screen.
+Dialogue: 0,0:17:43.85,0:17:45.73,Default,,0,0,0,,Don't look at the screen.\NDon't look at the screen.
+Dialogue: 0,0:17:45.93,0:17:47.85,Default,,0,0,0,,Uh..
+Dialogue: 0,0:17:55.17,0:17:57.77,Default,,0,0,0,,Oh, give it a rest, naughty.
+Dialogue: 0,0:17:57.97,0:17:59.93,Default,,0,0,0,,You've already lost!
+Dialogue: 0,0:18:00.93,0:18:02.89,Default,,0,0,0,,[all grunting]
+Dialogue: 0,0:18:04.21,0:18:06.45,Default,,0,0,0,,[music continues]
+Dialogue: 0,0:18:14.01,0:18:15.45,Default,,0,0,0,,(Robin)\NThe cane isn't real.
+Dialogue: 0,0:18:15.65,0:18:17.33,Default,,0,0,0,,Which means Mad Mod\Nis just as fake
+Dialogue: 0,0:18:17.53,0:18:18.61,Default,,0,0,0,,as everything else in here.
+Dialogue: 0,0:18:19.65,0:18:21.49,Default,,0,0,0,,Time for a reality check!
+Dialogue: 0,0:18:21.69,0:18:23.09,Default,,0,0,0,,Hyaaah!
+Dialogue: 0,0:18:32.61,0:18:34.81,Default,,0,0,0,,This should teach those\Nsaucy little ankle-biters
+Dialogue: 0,0:18:35.01,0:18:36.13,Default,,0,0,0,,some respect!
+Dialogue: 0,0:18:37.13,0:18:39.17,Default,,0,0,0,,Just a tick.\NI've lost Robin.
+Dialogue: 0,0:18:41.09,0:18:42.37,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:18:49.29,0:18:52.01,Default,,0,0,0,,Ha-ha. Minor technical\Nhitch, my duckies.
+Dialogue: 0,0:18:52.21,0:18:55.13,Default,,0,0,0,,Pay no mind.\NI'll have it fixed in a..
+Dialogue: 0,0:18:58.37,0:18:59.41,Default,,0,0,0,,Yeah!
+Dialogue: 0,0:18:59.61,0:19:01.57,Default,,0,0,0,,[babbling]
+Dialogue: 0,0:19:15.09,0:19:16.17,Default,,0,0,0,,My machines!
+Dialogue: 0,0:19:16.37,0:19:18.37,Default,,0,0,0,,That meddling little\Nsnot will pay for..
+Dialogue: 0,0:19:18.57,0:19:19.61,Default,,0,0,0,,Aah!
+Dialogue: 0,0:19:20.29,0:19:21.73,Default,,0,0,0,,Ah! Oooh!
+Dialogue: 0,0:19:22.17,0:19:24.49,Default,,0,0,0,,Uh, ahem, hello, governor.
+Dialogue: 0,0:19:24.93,0:19:26.21,Default,,0,0,0,,School's out, Mod.
+Dialogue: 0,0:19:26.41,0:19:29.21,Default,,0,0,0,,And you're lookin' at about\N20 years of detention.
+Dialogue: 0,0:19:34.57,0:19:35.73,Default,,0,0,0,,Ha!
+Dialogue: 0,0:19:39.37,0:19:42.97,Default,,0,0,0,,(Cyborg) Oh, yeah! This is\Ndefinitely the real deal.
+Dialogue: 0,0:19:43.17,0:19:46.33,Default,,0,0,0,,School always seems smaller\Nafter you graduate, doesn't it?
+Dialogue: 0,0:19:46.85,0:19:49.65,Default,,0,0,0,,Just don't expect me\Nto go to any reunions.
+Dialogue: 0,0:19:49.85,0:19:50.89,Default,,0,0,0,,Oh!
+Dialogue: 0,0:19:51.09,0:19:53.13,Default,,0,0,0,,I cannot awaken\NBeast Boy!
+Dialogue: 0,0:19:53.33,0:19:54.93,Default,,0,0,0,,I have tried the tickling
+Dialogue: 0,0:19:55.13,0:19:56.29,Default,,0,0,0,,all manner of bodily noises
+Dialogue: 0,0:19:56.49,0:19:58.29,Default,,0,0,0,,and the word underpants.
+Dialogue: 0,0:19:58.49,0:20:01.61,Default,,0,0,0,,I fear that this time\Nhis brain has gone forever!
+Dialogue: 0,0:20:01.93,0:20:03.69,Default,,0,0,0,,Beast boy had a brain?
+Dialogue: 0,0:20:04.49,0:20:06.57,Default,,0,0,0,,[laughing]
+Dialogue: 0,0:20:06.77,0:20:07.61,Default,,0,0,0,,Good one!
+Dialogue: 0,0:20:07.81,0:20:09.09,Default,,0,0,0,,[laughing]
+Dialogue: 0,0:20:10.69,0:20:12.89,Default,,0,0,0,,Dude...that's not funny!
+Dialogue: 0,0:20:13.09,0:20:14.85,Default,,0,0,0,,I totally have a brain!
+Dialogue: 0,0:20:16.37,0:20:17.85,Default,,0,0,0,,I just don't use it much.
+Dialogue: 0,0:20:22.13,0:20:24.49,Default,,0,0,0,,[theme music]
+Dialogue: 0,0:20:33.01,0:20:33.97,Default,,0,0,0,,{\i1}H'{\i0} T-e-e-n {\i1}N'{\i0}
+Dialogue: 0,0:20:34.17,0:20:35.53,Default,,0,0,0,,{\i1}N'{\i0} T-i-t-a-n-s N'
+Dialogue: 0,0:20:35.73,0:20:37.25,Default,,0,0,0,,{\i1}H'{\i0} Teen Titans {\i1}N'{\i0}
+Dialogue: 0,0:20:37.45,0:20:38.53,Default,,0,0,0,,{\i1}N' Let's go N"{\i0}
+Dialogue: 0,0:20:38.73,0:20:39.85,Default,,0,0,0,,{\i1}H'{\i0} T-e-e-n {\i1}N'{\i0}
+Dialogue: 0,0:20:40.05,0:20:41.17,Default,,0,0,0,,{\i1}N'{\i0} T-i-t-a-n-s N'
+Dialogue: 0,0:20:41.37,0:20:42.89,Default,,0,0,0,,{\i1}H'{\i0} Teen Titans {\i1}N'{\i0}
+Dialogue: 0,0:20:43.09,0:20:44.01,Default,,0,0,0,,{\i1}N' Let's go N"{\i0}
+Dialogue: 0,0:20:44.21,0:20:45.53,Default,,0,0,0,,{\i1}H'{\i0} T-e-e-n {\i1}N'{\i0}
+Dialogue: 0,0:20:45.73,0:20:46.77,Default,,0,0,0,,{\i1}N'{\i0} T-i-t-a-n-s N'
+Dialogue: 0,0:20:46.97,0:20:48.49,Default,,0,0,0,,{\i1}H'{\i0} Teen Titans {\i1}N'{\i0}
+Dialogue: 0,0:20:48.69,0:20:49.61,Default,,0,0,0,,{\i1}N' Let's go NH{\i0}
